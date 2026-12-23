@@ -19,9 +19,4 @@
 * **Data Source:** FotMob (Opta) – season percentiles as of 18.12.2026.
 * **Normalization:** Negative discipline metrics (*Fouls*, *Yellow Cards*) were inverted (`100 - percentile`) for group average calculations; *Dribbling* was excluded from group averages due to missing baseline data for Makuch.
 * **Author:** M. Kowalczyk (Football Scout & Data Analyst)
-Używaj kodu z rozwagą.
-2. W prawym górnym rogu ekranu kliknij zielony przycisk Commit changes....
-3. W okienku, które się pojawi, kliknij jeszcze raz zielony przycisk Commit changes.
-Gotowe! Twój projekt na GitHubie jest teraz w pełni profesjonalny i kompletny.
-Daj znać, jak zapiszesz zmiany – możemy wtedy przejść od razu do pierwszego ćwiczenia w PostgreSQL i DBeaverze na podstawie tych właśnie danych (zrobimy plik .sql do wrzucenia do tego samego repozytorium) albo zająć się kolejnym elementem Twojego portfolio!
-Odpowiedzi wygenerowane przez AI mogą zawierać błędy. Więcej informacji
+
