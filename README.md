@@ -1,4 +1,4 @@
-# Dwa-profile-napastnicy# Striker Profiles Analysis: Patryk Makuch vs Victor Lind ⚽📊
+Striker Profiles Analysis: Patryk Makuch vs Victor Lind ⚽📊
 
 **[EN]** Comparative data scouting analysis of two offensive profiles based on percentile ranks (FotMob / Opta data): **Patryk Makuch** (Raków Częstochowa – PKO BP Ekstraklasa) vs **Victor Lind** (Hammarby IF – Allsvenskan).
 
